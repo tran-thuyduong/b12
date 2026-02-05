@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Học Web cho học sinh lớp 12</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f8;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background-color: #1e88e5;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* ===== NAVIGATION ===== */
+        /* Định dạng thanh điều hướng */
+        nav {
+            background-color: #1565c0;
+            padding: 10px;
+        }
+        /* Định dạng liên kết */
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+        /* Hiệu ứng khi di chuột vào liên kết xuất hiện gạch chân */
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* ===== MAIN CONTENT ===== */
+        .main {
+            padding: 20px;
+        }
+        /* Định dạng nội dung trong khối */
+        .chon {
+            background: white;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px; /*bo tròn các góc*/
+        }
+
+        h2 {
+            color: #1e88e5;
+        }
+
+        img {
+            max-width: 100%;
+            border: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;/*gộp các đường viền thành một đường duy nhất.*/
+        }
+
+        table, th, td {
+            border: 1px solid #ccc;
+        }
+
+        th {
+            background-color: #e3f2fd;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        /* ===== FOOTER ===== */
+        .chantrang {
+            background-color: #0d47a1;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <h1>HỌC WEB – XU HƯỚNG MỚI CHO HỌC SINH LỚP 12</h1>
+        <p>Giúp việc học Tin học trở nên dễ dàng – thực tế – định hướng tương lai</p>
+    </header>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav>
+        <a href="#gioithieu">Giới thiệu</a>
+        <a href="#noidung">Nội dung</a>
+        <a href="#bang">Bảng học tập</a>
+        <a href="#media">Media</a>
+    </nav>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="main">
+
+        <!-- GIỚI THIỆU -->
+        <div class="chon" id="gioithieu">
+            <h2>1. Giới thiệu</h2>
+            <p>
+                Học thiết kế web giúp học sinh lớp 12 tiếp cận công nghệ hiện đại,
+                rèn tư duy logic và tạo ra các sản phẩm có tính ứng dụng trong đời sống.
+            </p>
+
+            <img src="https://hourofcode.vn/wp-content/uploads/2024/10/lap-trinh-web-HTML-CSS.png" alt="Học lập trình web">
+        </div>
+
+        <!-- NỘI DUNG + LIỆT KÊ -->
+        <div class="chon" id="noidung">
+            <h2>2. Nội dung học tập chính</h2>
+
+            <ul>
+                <li>Thiết kế giao diện web bằng HTML & CSS</li>
+                <li>Ứng dụng web trong học tập và cuộc sống</li>
+                <li>Định hướng nghề nghiệp CNTT trong tương lai</li>
+                <li>Kỹ năng tự học và sáng tạo số</li>
+            </ul>
+        </div>
+
+        <!-- BẢNG -->
+        <div class="chon" id="bang">
+            <h2>3. Bảng so sánh kỹ năng</h2>
+
+            <table>
+                <tr>
+                    <th>Kỹ năng</th>
+                    <th>Trước khi học Web</th>
+                    <th>Sau khi học Web</th>
+                </tr>
+                <tr>
+                    <td>Tư duy logic</td>
+                    <td>Cơ bản</td>
+                    <td>Tốt</td>
+                </tr>
+                <tr>
+                    <td>Sáng tạo</td>
+                    <td>Ít</td>
+                    <td>Cao</td>
+                </tr>
+                <tr>
+                    <td>Ứng dụng thực tế</td>
+                    <td>Hạn chế</td>
+                    <td>Rộng rãi</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- MEDIA -->
+        <div class="chon" id="media">
+            <h2>4. Hình ảnh – Âm thanh – Video</h2>
+
+            <h3>🎵 Âm thanh học tập</h3>
+            <audio controls>
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+            </audio>
+
+            <h3>🎬 Video giới thiệu học web</h3>
+            <video width="100%" controls>
+                <source src="https://www.shutterstock.com/shutterstock/videos/1017176872/preview/stock-footage-html-web-page-code-scrolling.webm" type="video/mp4">
+            </video>
+        </div>
+
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <div class="chantrang">
+        <p>© 2026 - Môn Tin học 12 | Thiết kế Web cơ bản</p>
+        <p>Học để làm – Học để sáng tạo – Học cho tương lai</p>
+    </div>
+
+</body>
+</html>
